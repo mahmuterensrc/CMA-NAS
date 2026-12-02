@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor directories
+.idea/
+.vscode/
+*.swp
+
+# Logs, checkpoints, and large model weights
+test_log/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Datasets
+data/
+*.tsp
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
